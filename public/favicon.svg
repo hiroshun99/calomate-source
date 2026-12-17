@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Calomate">
+  <rect width="64" height="64" rx="16" fill="#1c1d20"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#555860" stroke-width="7"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#f9682b" stroke-width="7" stroke-dasharray="84 36" stroke-linecap="round" transform="rotate(-90 32 32)"/>
+  <circle cx="32" cy="32" r="5" fill="#fff"/>
+</svg>
